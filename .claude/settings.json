@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip show *)",
+      "Bash(python -c \"import compressai; print\\(compressai.__version__\\)\")",
+      "Bash(python -c \"from compressai.zoo import cheng2020_attn; print\\('cheng2020_attn available'\\)\")",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl -s https://raw.githubusercontent.com/InterDigitalInc/CompressAI/master/examples/train.py)",
+      "Read(//dpl/**)",
+      "Bash(nvidia-smi --query-gpu=name,memory.total,memory.free --format=csv,noheader)",
+      "Bash(tmux new-session *)",
+      "Bash(tmux capture-pane *)",
+      "Bash(pkill -f scan_broken.py)",
+      "Bash(nohup /workspace/Learned-Image-Compression-with-GMM-and-Attention/venv/bin/python3 /workspace/Learned-Image-Compression-with-GMM-and-Attention/scan_broken.py)",
+      "Bash(echo \"PID: $!\")"
+    ],
+    "additionalDirectories": [
+      "/workspace/Learned-Image-Compression-with-GMM-and-Attention"
+    ]
+  }
+}

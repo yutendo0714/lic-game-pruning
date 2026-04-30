@@ -1,0 +1,47 @@
+Scanning 641907 files...
+  0/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00002/0117/im3.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00004/0121/im1.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00007/0753/im6.png
+  50000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00012/0177/im2.png
+  100000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00023/0236/im3.png
+  150000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00024/0674/im7.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00027/0695/im7.png
+  200000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00031/0380/im7.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00034/0947/im1.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00035/0320/im5.png
+  250000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00041/0242/im1.png
+  300000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00045/0364/im2.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00049/0330/im3.png
+  350000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00057/0141/im1.png
+  400000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00061/0482/im7.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00064/0065/im5.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00066/0468/im7.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00066/0751/im6.png
+  450000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00070/0144/im4.png
+  500000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00075/0778/im4.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00075/0778/im5.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00076/0904/im1.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00077/0714/im2.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00083/0044/im3.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00083/0350/im4.png
+  550000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00085/0147/im1.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00086/0103/im3.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00090/0046/im1.png
+  600000/641907...
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00094/0522/im3.png
+BROKEN: /dpl/datasets/vimeo_septuplet/sequences/00096/0273/im6.png
+
+Done. Total:641907  Broken:30
+Saved to /workspace/Learned-Image-Compression-with-GMM-and-Attention/broken_vimeo.txt
